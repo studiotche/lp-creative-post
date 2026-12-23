@@ -1,0 +1,15 @@
+{
+    // Publica esta página em studiotche.com/creativepost/. O resto do domínio continua no Worker studio-tche.
+    "$schema": "https://unpkg.com/wrangler/config-schema.json",
+    "name": "lp-creative-post",
+    "compatibility_date": "2026-12-01",
+    "assets": {
+        "directory": "./public",
+        "base_path": "/creativepost",
+        "html_handling": "force-trailing-slash"
+    },
+    "routes": [
+        { "pattern": "studiotche.com/creativepost", "zone_name": "studiotche.com" },
+        { "pattern": "studiotche.com/creativepost/*", "zone_name": "studiotche.com" }
+    ]
+}
