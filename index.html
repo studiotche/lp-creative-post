@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Post</title>
+<meta name="description" content="App para Mac e Windows que cria carrosséis, Stories e anúncios com IA na marca de cada cliente. Tudo editável num quadro, com calendário e agendamento.">
+<link rel="canonical" href="https://studiotche.com/creativepost/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Studio Tchê">
+<meta property="og:title" content="Creative Post: da ideia ao carrossel postado, com a cara de cada cliente">
+<meta property="og:description" content="A IA monta os slides na marca do cliente, e você edita tudo num quadro. Para Mac e Windows.">
+<meta property="og:url" content="https://studiotche.com/creativepost/">
+<meta property="og:image" content="https://studiotche.com/creativepost/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ee5a2b">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Creative Post","applicationCategory":"DesignApplication","operatingSystem":"macOS, Windows","inLanguage":"pt-BR","url":"https://studiotche.com/creativepost/","description":"App de computador que cria carrosséis, Stories, capas de Reels e anúncios com IA, na marca de cada cliente, com tudo editável.","publisher":{"@type":"Organization","name":"Studio Tchê","url":"https://studiotche.com/"}}
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo faixa">
+  <a class="marca" href="#inicio" aria-label="Creative Post, início">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h8v14H8zM4 7.5v9M20 7.5v9"/></svg>
+    Creative Post
+  </a>
+  <nav aria-label="Seções">
+    <a href="#editor">Editor</a>
+    <a href="#calendario">Calendário</a>
+    <a href="#clientes">Clientes</a>
+    <a href="#ia">IA</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="botao pequeno" data-beta href="https://wa.me/5551996757410?text=Oi!%20Quero%20entrar%20na%20lista%20do%20beta%20do%20Creative%20Post.">Entrar no beta</a>
+</header>
+
+<main id="conteudo">
+
+<section class="abertura" id="inicio">
+  <div class="faixa chamada">
+    <h1>Da ideia ao carrossel postado, com&nbsp;a&nbsp;cara de cada cliente</h1>
+    <div>
+      <p>Escreva o tema. A IA monta os slides na marca do cliente, e você edita o que quiser num quadro, letra por letra.</p>
+      <a class="botao" data-beta href="https://wa.me/5551996757410?text=Oi!%20Quero%20entrar%20na%20lista%20do%20beta%20do%20Creative%20Post.">Entrar na lista do beta</a>
+      <small>App para Mac e Windows. A conversa abre no WhatsApp do Studio Tchê.</small>
+    </div>
+  </div>
+
+  <form class="demo" id="demo" aria-label="Experimente: troque o cliente e o visual">
+    <div class="faixa linha">
+      <fieldset class="clientes">
+        <legend>Cliente</legend>
+        <label><input type="radio" name="cliente" value="forno" checked><span><i style="--a:#1f6b4a;--b:#ffc02e"></i>Forno da Vila</span></label>
+        <label><input type="radio" name="cliente" value="serena"><span><i style="--a:#c8376a;--b:#ff9db4"></i>Clínica Serena</span></label>
+        <label><input type="radio" name="cliente" value="pedal"><span><i style="--a:#1f4fff;--b:#ffd91f"></i>Oficina Pedal</span></label>
+      </fieldset>
+      <p class="pedido" aria-live="polite"><b>Pedido</b> <span id="pedido">Por que o nosso pão demora 24 horas, em 5 slides</span></p>
+    </div>
+
+    <ul class="tira" id="tira" tabindex="0" aria-label="Carrossel de exemplo, 5 slides">
+      <li><img src="img/slides/forno-impacto.webp" width="600" height="750" alt="Por que o nosso pão demora 24 horas" fetchpriority="high"></li>
+      <li><img src="img/slides/forno-impacto.webp" width="600" height="750" alt="O fermento trabalha sozinho"></li>
+      <li><img src="img/slides/forno-impacto.webp" width="600" height="750" alt="A casca se decide no forno"></li>
+      <li><img src="img/slides/forno-impacto.webp" width="600" height="750" alt="Como guardar em casa"></li>
+      <li><img src="img/slides/forno-impacto.webp" width="600" height="750" alt="A fornada sai às 7h"></li>
+    </ul>
+
+    <div class="faixa linha">
+      <fieldset class="visuais">
+        <legend>Visual</legend>
+        <label><input type="radio" name="visual" value="impacto" checked><span>Impacto</span></label>
+        <label><input type="radio" name="visual" value="minimalista"><span>Minimalista</span></label>
+        <label><input type="radio" name="visual" value="editorial"><span>Editorial</span></label>
+        <label><input type="radio" name="visual" value="post"><span>Post de texto</span></label>
+        <label><input type="radio" name="visual" value="caderno"><span>Caderno</span></label>
+        <label><input type="radio" name="visual" value="contraste"><span>Contraste</span></label>
+        <label><input type="radio" name="visual" value="moldura"><span>Moldura</span></label>
+      </fieldset>
+      <div class="setas">
+        <button type="button" data-passo="-1" aria-label="Slide anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg></button>
+        <button type="button" data-passo="1" aria-label="Próximo slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<section class="editor" id="editor">
+  <div class="faixa titulo">
+    <h2>A IA entrega a primeira versão. O quadro é seu.</h2>
+    <p>Cada título, forma e foto chega como camada editável, nunca achatado numa imagem só.</p>
+  </div>
+  <div class="faixa">
+    <picture>
+      <source media="(max-width: 700px)" srcset="img/editor-celular.webp" width="1200" height="1009">
+      <img class="tela" src="img/editor-1440.webp" srcset="img/editor-1440.webp 1440w, img/editor.webp 2400w" sizes="(max-width: 1300px) 92vw, 1240px" width="2400" height="1500" loading="lazy" alt="O editor com seis carrosséis da padaria no quadro. Embaixo, a conversa com a IA: a pessoa pediu um título mais curioso, e a IA fez uma alteração.">
+    </picture>
+    <div class="tres">
+      <div><h3>Peça por escrito</h3><p>Selecione um slide e escreva “deixa o título mais curioso”. A IA muda só aquilo, e um desfazer volta tudo.</p></div>
+      <div><h3>Ou mexa com a mão</h3><p>Caneta, formas, camadas, guias de alinhamento, texto com estilos misturados e atalhos de teclado.</p></div>
+      <div><h3>Ou cole do Figma</h3><p>Copie um frame com Ctrl+C e cole no quadro. Textos, formas e fotos chegam editáveis. Na primeira vez, o app pede a sua chave do Figma.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="colagem">
+  <div class="faixa duas">
+    <div>
+      <h2>Fita, papel rasgado e letra recortada, sem sair do app</h2>
+      <p>Os acabamentos de colagem ficam na barra do quadro, já nas cores da marca. Estes três posts foram feitos e exportados lá.</p>
+      <ul>
+        <li>Fundo da foto recortado no seu computador</li>
+        <li>Borda de adesivo e sombra de papel</li>
+        <li>Papel rasgado, amassado e fita estampada</li>
+        <li>Rabisco e traço à mão</li>
+        <li>Texto em curva</li>
+        <li>Pessoa passando na frente do título</li>
+        <li>Carrossel contínuo, com a arte atravessando os cards</li>
+      </ul>
+    </div>
+    <div class="leque">
+      <img src="img/colagem-serena.webp" width="900" height="1125" loading="lazy" alt="Post cor-de-rosa com um sol de óculos escuros, a frase em volta “repasse a cada duas horas” e um papel rasgado escrito “o sol não tira folga”.">
+      <img src="img/colagem-pedal.webp" width="900" height="1125" loading="lazy" alt="Post azul com o letreiro rabiscado “Bora pedalar”, uma roda e um capacete em forma de adesivo.">
+      <img src="img/colagem-forno.webp" width="900" height="1125" loading="lazy" alt="Post com um bilhete de papel amassado: “Pão bom não tem pressa. Tem hora de sair do forno.” Embaixo, a palavra “devagar” em letras recortadas.">
+    </div>
+  </div>
+</section>
+
+<section class="materia">
+  <div class="faixa">
+    <h2>Sem tema? Comece por algo que já existe</h2>
+    <dl>
+      <div><dt>Um link de produto</dt><dd>O app lê título, descrição, preço e fotos, e prepara um carrossel de venda.</dd></div>
+      <div><dt>Uma matéria</dt><dd>Fica só o texto, sem menu nem rodapé. A IA escreve com as próprias palavras.</dd></div>
+      <div><dt>Um vídeo do YouTube</dt><dd>A transcrição vira o material do carrossel.</dd></div>
+      <div><dt>Um PDF</dt><dd>O texto das páginas vira slides.</dd></div>
+      <div><dt>Um áudio ou vídeo seu</dt><dd>A fala vira texto no próprio computador. O arquivo não sai dele.</dd></div>
+      <div><dt>Só o nicho do cliente</dt><dd>Dez ideias de post, cada uma com o título da capa e o motivo.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="mes" id="calendario">
+  <div class="faixa titulo">
+    <h2>Um mês de posts para você só aprovar</h2>
+    <p>Todos os clientes no mesmo calendário. Arraste um post para mudar o dia.</p>
+  </div>
+  <div class="faixa">
+    <picture>
+      <source media="(max-width: 700px)" srcset="img/calendario-celular.webp" width="1000" height="1352">
+      <img class="tela" src="img/calendario.webp" width="2000" height="1137" loading="lazy" alt="Calendário de janeiro de 2027 com os posts de três clientes: publicados em verde, agendados em azul e planejados com borda tracejada.">
+    </picture>
+    <ol>
+      <li><h3>Sugerir</h3><p>A IA propõe um tema para cada horário livre do cliente, até 15 por mês.</p></li>
+      <li><h3>Criar</h3><p>Ela faz os carrosséis e as legendas enquanto você trabalha em outra tela.</p></li>
+      <li><h3>Revisar</h3><p>Você vê um post por vez: aprova, pede de novo ou abre no editor.</p></li>
+      <li><h3>Agendar</h3><p>O aprovado sai no Instagram e no Facebook, no dia e na hora marcados.</p></li>
+    </ol>
+    <p class="aviso">Nada é agendado nem postado sem o seu Aprovar.</p>
+  </div>
+</section>
+
+<section class="kit" id="clientes">
+  <div class="celulares">
+    <img src="img/celular-post.webp" width="760" height="1571" loading="lazy" alt="Prévia do post da padaria aberto num celular, com a legenda e as hashtags.">
+    <img src="img/celular-perfil.webp" width="760" height="1571" loading="lazy" alt="Prévia do perfil da padaria num celular, com nove posts no grid.">
+  </div>
+  <div class="texto">
+    <h2>Cada cliente no seu canto, com a sua marca</h2>
+    <p>Cores, fontes, logo e tom de voz ficam no kit do cliente. Todo projeto novo já nasce com ele.</p>
+    <dl>
+      <div><dt>Prévia no celular</dt><dd>Veja o post e o grid do perfil antes de publicar, e exporte a imagem para mandar ao cliente.</dd></div>
+      <div><dt>Pessoas da marca</dt><dd>As fotos reais de quem aparece nos posts, guardadas só com a autorização registrada.</dd></div>
+      <div><dt>Do seu jeito</dt><dd>O app compara o que a IA fez com o que você deixou pronto e propõe ajustes. Só muda se você aprovar.</dd></div>
+      <div><dt>Três idiomas</dt><dd>Cada cliente posta em português, inglês ou espanhol.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="contas" id="ia">
+  <div class="faixa">
+    <div class="titulo">
+      <h2>Use a IA que você já assina</h2>
+      <p>Entre com a sua conta, sem chave de API. O consumo conta no plano que você já tem.</p>
+    </div>
+    <ul>
+      <li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Grok</li><li>GitHub Copilot</li><li>Muse</li><li>OpenRouter</li>
+    </ul>
+    <p class="chave">Prefere chave de API? O app também aceita OpenAI, Google, Anthropic, xAI, DeepSeek, Meta, OpenCode e servidores compatíveis, como Ollama e LM Studio.</p>
+  </div>
+</section>
+
+<section class="saida">
+  <div class="faixa">
+    <h2>Sai no tamanho e no arquivo que o post pede</h2>
+    <div class="formatos">
+      <div style="--p:4/5;--c:#1f6b4a;--t:#fff"><b>4:5</b><span>Carrossel</span></div>
+      <div style="--p:3/4;--c:#ffc02e;--t:#1b1a18"><b>3:4</b><span>Carrossel</span></div>
+      <div style="--p:1/1;--c:#1f4fff;--t:#fff"><b>1:1</b><span>Anúncio</span></div>
+      <div style="--p:9/16;--c:#c8376a;--t:#fff"><b>9:16</b><span>Story, Reels e anúncio</span></div>
+    </div>
+    <dl class="arquivos">
+      <div><dt>PNG e JPG</dt><dd>Cada slide no tamanho exato, numerado.</dd></div>
+      <div><dt>PDF</dt><dd>Um slide por página, para o LinkedIn ou para mandar ao cliente.</dd></div>
+      <div><dt>Vídeo MP4</dt><dd>Os slides animados, num Reels só ou um vídeo por card.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="perguntas" id="perguntas">
+  <div class="faixa duas">
+    <h2>Perguntas de quem vai usar todo dia</h2>
+    <div>
+      <details open><summary>Preciso pagar a IA à parte?</summary><p>O app usa a conta de IA que você já tem, dentro dos limites do seu plano. Se preferir chave de API, quem cobra o uso é a empresa da IA.</p></details>
+      <details><summary>A IA também cria as imagens?</summary><p>Sim. Ilustrações saem com qualquer IA conectada. Fotos pedem a conta do ChatGPT ou uma chave da OpenAI ou do Google. Também dá para usar só as suas fotos.</p></details>
+      <details><summary>Como o post chega ao Instagram?</summary><p>Você conecta o Instagram e o Facebook do cliente e publica ou agenda pelo app. No post agendado, o computador precisa estar ligado na hora, com o app aberto ou na bandeja.</p></details>
+      <details><summary>E se eu não gostar do que a IA fez?</summary><p>Um desfazer tira o carrossel inteiro. Você também pode trocar o visual sem perder o texto, comparar outras capas, pedir outra versão ou editar na mão.</p></details>
+      <details><summary>Onde ficam os meus arquivos?</summary><p>Numa pasta do seu computador, com as chaves guardadas no cofre do sistema. Sai dele o que você pede à IA que escolheu e o que você manda publicar.</p></details>
+      <details><summary>Funciona no celular?</summary><p>Não. É um app para Mac e Windows. A prévia mostra como o post fica no celular.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="fim" id="beta">
+  <div class="faixa">
+    <h2>Quer testar com os seus clientes?</h2>
+    <p>Mande uma mensagem e entre na lista do beta. Conte quantos clientes você atende e o que posta hoje.</p>
+    <a class="botao" data-beta href="https://wa.me/5551996757410?text=Oi!%20Quero%20entrar%20na%20lista%20do%20beta%20do%20Creative%20Post.">Entrar na lista do beta</a>
+    <small>Prefere e-mail? Escreva para <a href="mailto:contato@studiotche.com?subject=Beta%20do%20Creative%20Post">contato@studiotche.com</a></small>
+  </div>
+</section>
+
+</main>
+
+<footer class="faixa">
+  <p><b>Creative Post</b>, um app do <a href="https://studiotche.com/">Studio Tchê</a>.</p>
+  <nav aria-label="Rodapé">
+    <a href="https://www.instagram.com/studiotche_/">Instagram</a>
+    <a href="https://studiotche.com/termos-de-uso/">Termos de uso</a>
+    <a href="https://studiotche.com/politica-de-privacidade/">Privacidade</a>
+  </nav>
+  <p class="notas">As marcas, os perfis e os posts das telas são fictícios. Instagram, Facebook, Figma, ChatGPT e as demais marcas citadas pertencem aos seus donos e não têm vínculo com o Creative Post.</p>
+</footer>
+
+<script src="js/demo.js" defer></script>
+</body>
+</html>
